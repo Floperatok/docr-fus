@@ -15,7 +15,7 @@ uv sync
 ```
 
 ## Usage
-For now, only items and coefficients detection on the crushing menu is implemented. Activate it with the --crushing flag.
+For now, only items and coefficients detection on the crushing menu is implemented. Activate it with the `--crushing` flag.
 
 Run on an existing screenshot:
 ``` 
